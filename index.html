@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>لوحة ترحيب</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: black;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: black;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        .glow {
+            font-size: 50px;
+            font-weight: bold;
+            color: black;
+            text-shadow:
+                0 0 5px white,
+                0 0 10px white,
+                0 0 20px white,
+                0 0 40px white;
+            animation: glow 1s infinite alternate;
+        }
+
+        @keyframes glow {
+            from {
+                text-shadow: 0 0 5px white, 0 0 10px white, 0 0 20px white;
+            }
+            to {
+                text-shadow: 0 0 20px white, 0 0 40px white, 0 0 60px white;
+            }
+        }
+
+        .extra-text {
+            margin-top: 20px;
+            font-size: 30px;
+            color: black;
+            text-shadow:
+                0 0 5px white,
+                0 0 10px white,
+                0 0 20px white;
+        }
+    </style>
+</head>
+<body>
+    <div class="glow">اذ ضربنا نضرب بيد من حديد</div>
+    <div class="extra-text">زحف</div>
+
+    <audio autoplay loop>
+        <source src="https://f.top4top.io/m_3508g02581.mp3" type="audio/mpeg">
+    </audio>
+</body>
+</html>
